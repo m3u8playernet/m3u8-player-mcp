@@ -1,0 +1,23 @@
+{
+  "name": "m3u8-player",
+  "displayName": "M3U8 Player",
+  "version": "1.0.0",
+  "description": "Free stateless HLS/M3U8 manifest parser, stream URL & CORS checker, and M3U playlist cleaner Remote MCP (https://m3u8-player.net).",
+  "author": {
+    "name": "M3U8 Player",
+    "url": "https://m3u8-player.net"
+  },
+  "homepage": "https://m3u8-player.net",
+  "repository": "https://github.com/m3u8playernet/m3u8-player-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "m3u8",
+    "hls",
+    "m3u8-player",
+    "m3u-playlist",
+    "streaming-debug",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}

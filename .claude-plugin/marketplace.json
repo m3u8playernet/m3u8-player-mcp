@@ -1,0 +1,17 @@
+{
+  "name": "m3u8-player",
+  "owner": {
+    "name": "M3U8 Player",
+    "email": "support@m3u8-player.net"
+  },
+  "metadata": {
+    "description": "Free stateless HLS/M3U8 manifest parser, CORS & stream checker, and M3U playlist cleaner Remote MCP (https://m3u8-player.net)."
+  },
+  "plugins": [
+    {
+      "name": "m3u8-player",
+      "source": "./",
+      "description": "Inspect HLS/M3U8 manifests, diagnose stream reachability & browser CORS headers, and clean M3U playlists via https://m3u8-player.net/mcp."
+    }
+  ]
+}

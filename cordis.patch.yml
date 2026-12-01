@@ -1,0 +1,8 @@
+- op: insert
+  path: ~
+  value:
+    '@deepseek-ai/dsh-mcp-client':
+      name: m3u8-player
+      transport: streamable-http
+      url: https://m3u8-player.net/mcp
+      failOnStartupError: false
